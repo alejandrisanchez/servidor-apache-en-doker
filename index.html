@@ -1,3 +1,83 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Prueba Apache + Docker + GitHub</title><style>body{background:#0f172a;color:#f8fafc;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0}.card{background:#1e293b;padding:28px;border-radius:12px;max-width:540px;border:1px solid #334155}button{background:#38bdf8;color:#082f49;border:none;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;margin-top:12px}#msg{margin-top:12px;color:#4ade80}</style></head><body><div class="card"><h1>Web de Prueba en Apache + Docker</h1><p>Sirve este archivo desde GitHub y Docker Compose en el puerto 8080, separado de n8n (5678).</p><button type="button" onclick="document.getElementById('msg').textContent='Interacción OK: '+new Date().toLocaleTimeString()">Probar estado</button><div id="msg"></div></div></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NEXOTECH: desarrollo web, soporte informático, redes e infraestructura y seguridad digital.">
+  <meta name="theme-color" content="#0b1220">
+  <title>NEXOTECH | Soluciones tecnológicas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#top" aria-label="NEXOTECH, inicio"><span class="brand-mark">N</span><span>NEXO<span class="accent">TECH</span><small> SOLUCIONES TECNOLÓGICAS</small></span></a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#proceso">Proceso</a>
+        <a class="nav-cta" href="#contacto">Hablemos <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
 
-<!-- prueba en 8080 -->
+  <main>
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> TECNOLOGÍA CON PROPÓSITO</div>
+        <h1>Ideas que conectan.<br><span class="gradient-text">Soluciones que</span><br>impulsan.</h1>
+        <p class="hero-lead">Transformamos desafíos tecnológicos en experiencias digitales simples, útiles y preparadas para crecer.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#servicios">Explorar servicios <span>↗</span></a><a class="button button-quiet" href="#proyectos">Ver proyectos <span>→</span></a></div>
+        <div class="hero-proof"><div class="proof-avatars"><span>N</span><span>+</span><span>✦</span></div><p><strong>Ideas, tecnología y compromiso</strong><br><small>Un enfoque claro para cada desafío.</small></p></div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Ilustración abstracta de tecnología y conexiones">
+        <div class="visual-grid"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core"><span class="core-symbol">N</span><span class="core-caption">NEXOTECH<br><small>DIGITAL SYSTEMS</small></span></div>
+        <div class="float-card card-top"><span class="mini-icon">⌘</span><span><b>Desarrollo</b><small>Experiencias web</small></span><i>↗</i></div>
+        <div class="float-card card-bottom"><span class="mini-icon">⌁</span><span><b>Conectividad</b><small>Redes e infraestructura</small></span><i>↗</i></div>
+        <div class="visual-tag">TECNOLOGÍA <b>·</b> INNOVACIÓN <b>·</b> CONFIANZA</div>
+      </div>
+      <div class="hero-bottom"><span>01 / 04</span><span class="line"></span><span>DISEÑAMOS EL FUTURO DIGITAL</span></div>
+    </section>
+
+    <section class="intro section container" id="nosotros">
+      <div class="section-kicker">01 — NOSOTROS</div>
+      <div class="intro-grid"><h2>La tecnología funciona mejor cuando <span class="muted">está al servicio de las personas.</span></h2>
+        <div class="intro-text"><p>En NEXOTECH creemos que cada proyecto merece una solución pensada con criterio. Combinamos creatividad, conocimiento técnico y atención al detalle para acercar la tecnología a las necesidades reales.</p><a class="text-link" href="#proceso">Conocé cómo trabajamos <span>↗</span></a></div>
+      </div>
+      <div class="values"><article><span>01</span><h3>Claridad</h3><p>Explicamos cada solución de forma simple y transparente.</p></article><article><span>02</span><h3>Compromiso</h3><p>Trabajamos con responsabilidad en cada etapa.</p></article><article><span>03</span><h3>Evolución</h3><p>Buscamos mejorar, aprender y construir a largo plazo.</p></article></div>
+    </section>
+
+    <section class="services section" id="servicios"><div class="container">
+      <div class="section-kicker">02 — QUÉ HACEMOS</div><div class="section-heading"><h2>Soluciones para<br><span class="muted">un mundo conectado.</span></h2><p>Servicios digitales y tecnológicos para acompañar tus ideas desde el primer paso.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-top"><span class="service-icon">⌘</span><span>01</span></div><h3>Desarrollo web</h3><p>Sitios modernos, adaptables y claros para presentar tu marca o proyecto en internet.</p><a href="#contacto" aria-label="Consultar por desarrollo web">↗</a></article>
+        <article class="service-card"><div class="service-top"><span class="service-icon">⌁</span><span>02</span></div><h3>Soporte informático</h3><p>Asistencia, mantenimiento y diagnóstico para que tus equipos funcionen mejor.</p><a href="#contacto" aria-label="Consultar por soporte informático">↗</a></article>
+        <article class="service-card"><div class="service-top"><span class="service-icon">⌘</span><span>03</span></div><h3>Redes e infraestructura</h3><p>Organización y configuración de redes para conectar dispositivos y recursos.</p><a href="#contacto" aria-label="Consultar por redes e infraestructura">↗</a></article>
+        <article class="service-card"><div class="service-top"><span class="service-icon">◈</span><span>04</span></div><h3>Seguridad digital</h3><p>Buenas prácticas para proteger información, accesos y entornos de trabajo.</p><a href="#contacto" aria-label="Consultar por seguridad digital">↗</a></article>
+      </div>
+    </div></section>
+
+    <section class="projects section container" id="proyectos">
+      <div class="section-kicker">03 — TRABAJO DESTACADO</div><div class="section-heading"><h2>Ideas que toman<br><span class="muted">forma digital.</span></h2><p>Una selección conceptual de áreas donde aplicamos diseño y tecnología.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-large"><div class="project-art art-web"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><span></span><b></b><b></b><div class="mock-blocks"><i></i><i></i><i></i></div></div></div></div><div class="project-info"><div><span>DISEÑO & DESARROLLO</span><h3>Presencia digital</h3></div><span class="project-arrow">↗</span></div></article>
+        <article class="project-card"><div class="project-art art-network"><div class="network-node n1"></div><div class="network-node n2"></div><div class="network-node n3"></div><div class="network-node n4"></div><div class="network-lines"></div><div class="network-center">N</div></div><div class="project-info"><div><span>INFRAESTRUCTURA</span><h3>Redes conectadas</h3></div><span class="project-arrow">↗</span></div></article>
+      </div><p class="disclaimer">Proyectos ilustrativos para presentar nuestras áreas de trabajo.</p>
+    </section>
+
+    <section class="process section" id="proceso"><div class="container">
+      <div class="section-kicker">04 — METODOLOGÍA</div><div class="section-heading"><h2>Un proceso claro.<br><span class="muted">Mejores resultados.</span></h2><p>Ordenamos cada proyecto en etapas concretas para avanzar con objetivos definidos.</p></div>
+      <div class="steps"><article><span>01</span><div class="step-dot"></div><h3>Escuchar</h3><p>Entendemos la necesidad, el contexto y los objetivos.</p></article><article><span>02</span><div class="step-dot"></div><h3>Planificar</h3><p>Definimos alcance, prioridades y una solución adecuada.</p></article><article><span>03</span><div class="step-dot"></div><h3>Desarrollar</h3><p>Construimos, probamos y ajustamos cada detalle.</p></article><article><span>04</span><div class="step-dot"></div><h3>Entregar</h3><p>Presentamos el resultado y documentamos el trabajo.</p></article></div>
+    </div></section>
+
+    <section class="contact section container" id="contacto"><div class="contact-panel"><div class="contact-orb"></div><div class="section-kicker">05 — CONTACTO</div><div class="contact-content"><div><h2>Tu próxima idea<br>puede empezar <span class="gradient-text">hoy.</span></h2><p>Contanos qué necesitás y exploremos juntos una solución.</p></div><a class="button button-primary" href="mailto:hola@nexotech.example?subject=Consulta%20NEXOTECH">Escribinos <span>↗</span></a></div><div class="contact-foot"><span>HAGAMOS QUE SUCEDA.</span><span>RESPUESTA · CLARIDAD · SOLUCIONES</span></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-main"><a class="brand" href="#top"><span class="brand-mark">N</span><span>NEXO<span class="accent">TECH</span><small> SOLUCIONES TECNOLÓGICAS</small></span></a><p>Tecnología con propósito.<br>Soluciones que conectan.</p><div class="footer-links"><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> NEXOTECH. Sitio demostrativo.</span><a href="#top">VOLVER ARRIBA ↑</a></div></footer>
+</body>
+</html>
